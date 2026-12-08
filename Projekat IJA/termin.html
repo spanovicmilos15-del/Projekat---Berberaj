@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zakazivanje termina</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="okvir">
+        <img src="img/barber-pole.webp" alt="logo" class="logo">
+        <div class="container">
+            <h1>Zakazivanje termina</h1>
+            <nav>
+                <ul class="nav-lista">
+                    <li><a class="nav-link" href="index.html">Početna</a></li>
+                    <li><a class="nav-link" href="termin.html">Zakazivanje termina</a></li>
+                    <li><a class="nav-link" href="nasrad.html">Naš rad</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <div class="termin">
+            <h2>Zakazivanje termina</h2>
+            <form action="zakazano.html" method="post">
+                <label for="ime">Vaše ime:</label>
+                <input type="text" id="ime" name="ime" required>
+
+                <label for="frizer">Odaberite frizera:</label>
+                <select name="frizer" id="frizer" required>
+                    <option value="">Odaberite frizera</option>
+                    <option value="frizer1">Stefan</option>
+                    <option value="frizer2">Dušan</option>
+                    <option value="frizer3">Uroš</option>
+                </select>
+
+                <label for="telefon">Telefon:</label>
+                <input type="tel" id="telefon" name="telefon" required>
+
+                <label for="datum">Datum termina:</label>
+                <input type="date" id="datum" name="datum" required>
+
+                <label for="vreme">Vreme:</label>
+                <select name="vreme" id="vreme" required>
+                    <option value="">Odaberite vreme</option>
+                    <option value="09:00">09:00</option>
+                    <option value="10:00">10:00</option>
+                    <option value="11:00">11:00</option>
+                    <option value="12:00">12:00</option>
+                    <option value="13:00">13:00</option>
+                    <option value="14:00">14:00</option>
+                    <option value="15:00">15:00</option>
+                    <option value="16:00">16:00</option>
+                    <option value="17:00">17:00</option>
+                    <option value="18:00">18:00</option>
+                </select>
+
+                <label for="tekst">Poruka:</label>
+                <textarea id="tekst" name="tekst" rows="5" cols="30" placeholder="Želite da znamo nešto?"></textarea>
+                <button type="submit"><h4>Zakaži svoj termin!</h4></button>
+            </form>
+        </div>
+    </main>
+    <footer>
+        <div>
+            <p>&copy; 2026 Berberaj Brica. Sva prava zadržana.</p>
+        </div>
+    </footer>
+</body>
+</html>

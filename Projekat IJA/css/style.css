@@ -1,0 +1,285 @@
+body {
+    background-color: black;
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+}
+.okvir{
+    background-image: url("../img/pozadina.png");
+    background-size: cover;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.okvir .logo{
+    width: 150px;
+    height: 150px;
+    position: absolute;
+    left: 20px;
+    top: 5px;
+}
+.container {
+    text-align: center;
+    border-bottom: 3px solid white;
+}
+.container h1 {
+    font-size: 50px;
+    margin: 20px;
+}
+.container ul {
+    list-style: none;
+    margin: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.container ul .nav-link {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    box-sizing: border-box;
+    padding: 15px;
+    margin: 15px;
+    border: 1px solid white;
+    border-radius: 50px;
+}
+.container ul .nav-link:hover {
+    background-color: white;
+    color: black;
+}
+.uvod {
+    text-align: center;
+    padding: 20px;
+}
+.uvod h2 {
+    font-size: 30px;
+    font-weight: bold;
+    padding: 20px;
+    margin: 10px;
+    margin-top: 20px;
+    border-radius: 10px;
+    border: 1px solid white;
+    display: inline-block;
+}
+.uvod h2:hover {
+    transform: scale(1.2);
+    transition: 0.25s;
+}
+.uvod p {
+    font-size: 20px;
+    line-height: 25px;
+    max-width: 500px;
+    border-top: dashed white;
+    border-bottom: dashed white;
+    padding: 10px;
+    margin: 10px auto;
+}
+.uvod p:hover {
+    transform: scale(1.2);
+    transition: 0.25s;
+}
+.info-sekcija {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    background-color: dimgray;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 20px;
+}
+.info-sekcija h3 {
+    font-size: 30px;
+    text-align: center;
+}
+.info-sekcija p {
+    font-size: 15px;
+    text-align: center;
+}
+.info-sekcija img{
+    width: 50px;
+    height: 60px;
+    display: block;
+    margin: 0 auto;
+}
+.info-sekcija img:hover {
+    transform: scale(1.5);
+}
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+main {
+    animation: fadeIn 0.9s ease-in;
+}
+.termin {
+    max-width: 400px;
+    border: 2px solid white;
+    padding: 20px;
+    margin: 30px auto;
+    background-color: rgb(53, 51, 51);
+}
+.termin h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+.termin label {
+    display: block;
+    margin: 10px auto;
+}
+.termin input {
+    display: block;
+    width: 100%;
+    margin: 10px auto;
+    box-sizing: border-box;
+}
+.termin input:focus {
+    outline: black;
+    border: 2px solid black;
+}
+.termin select {
+    width: 100%;
+    margin: 10px auto;
+    box-sizing: border-box;
+}
+.termin select:focus {
+    outline: black;
+    border: 2px solid black;
+}
+.termin textarea {
+    display: block;
+    width: 100%;
+    margin: 10px auto;
+    box-sizing: border-box;
+}
+.termin textarea:focus {
+    outline: black;
+    border: 2px solid black;
+}
+.termin button {
+    display: flex;
+    justify-content: center;
+    margin: 20px auto;
+}
+.termin button:hover {
+    transform: scale(1.1);
+    outline: 2px solid black;
+    text-decoration: underline;
+    font-weight: bold;
+    color: white;
+    background-color: black;
+}
+.zakazano {
+    text-align: center;
+    font-size: 30px;
+    margin: 50px auto;
+}
+.onama {
+    margin: 30px auto;
+    border-top: dashed white;
+    border-bottom: dashed white;
+    max-width: 800px;
+    padding: 10px;
+}
+.onama h2 {
+    font-size: 25px;
+    text-align:center;
+}
+.onama p:first-of-type{
+    font-size: 20px;
+    text-align: left;
+}
+.onama p:nth-of-type {
+    font-size: 18px;
+    text-align: left;
+}
+.onama p:last-of-type {
+    font-size: 16px;
+    text-align: left;
+    font-weight: bold;
+}
+.onama:hover {
+    transform: scale(1.1);
+    transition: 0.25s;
+}
+.galerija {
+    text-align: center;
+}
+.galerija h2{
+    text-align: center;
+    border: 1px dashed white;
+    box-sizing: border-box;
+    padding: 20px;
+    margin: 40px;
+}
+.galerija .slike {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+.galerija .frizura {
+    text-align: center;
+    margin-top: 0;
+    padding: 10px;
+}
+.galerija .frizura:hover {
+    font-size: 25px;
+    transition: 0.3s;
+}
+footer {
+    text-align: center;
+    background-color: dimgray;
+}
+@media (max-width: 768px) {
+    header,
+    .okvir {
+        position: static;
+        height: auto;
+        padding: 12px 10px;
+    }
+
+    .okvir img {
+        display: none;
+    }
+
+    .okvir h1 {
+        font-size: 26px;
+        margin: 0 0 10px 0;
+    }
+
+    nav ul,
+    .nav-lista {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        padding: 0;
+        margin: 0;
+    }
+
+    nav a,
+    .nav-link a {
+        display: inline-block;
+        font-size: 14px;
+        padding: 6px 14px;
+    }
+
+    .uvod p {
+        font-size: 16px;
+        line-height: 22px;
+        max-width: 100%;
+    }
+
+    .info-sekcija {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding: 15px;
+    }
